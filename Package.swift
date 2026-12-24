@@ -17,7 +17,7 @@ let package = Package(
             targets: ["ImageCharts"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-crypto.git", from: "5.3.0")
+        .package(url: "https://github.com/apple/swift-crypto.git", from: "5.4.0")
     ],
     targets: [
         .target(
